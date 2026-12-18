@@ -2,7 +2,7 @@
 
 A small internal tool for monthly performance check-ins at Crystal Group.
 
-**Live app:** https://your-app.vercel.app
+**Live app:** https://crystal-checkins-gules.vercel.app/
 
 Managers score each team member from 1 to 5 on **Output Quality**, **Attendance** and **Teamwork** and add a written comment. Employees see their score history and feedback as a timeline.
 
